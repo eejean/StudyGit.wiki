@@ -4,6 +4,9 @@ Welcome to the StudyGit wiki!
 * vi test.java // make your change
 * git add test.java // let git track test.java
 * git commit -m 'add test.java' // check in your change
+
+* git remote add origin git@github.com:youname/Test.git //连接远程仓库并建了一个名叫：origin的别名
+
 * git push   // push master to origin (local to remote)
 * git push origin jchen/test:master  // push jchen/test:master to origin
 * git push origin :jchen/test  
