@@ -12,6 +12,8 @@ Welcome to the StudyGit wiki!
 * git push origin :jchen/test  
 * git push origin :Algorithm // delete branch Algorithm on github
 
+* git pull origin master // pull the change from remote to local
+
 * git rm -rf SortMethods/  // must use ‘git rm’ to remove files or directories
 
 * git reset --hard HEAD // revert to previous git commit
